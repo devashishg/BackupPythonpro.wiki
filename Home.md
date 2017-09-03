@@ -1,8 +1,5 @@
-import os, shutil
-
-#import fnmatch
+'import os, shutil
 from shutil import copyfile
-
 srce=raw_input("Enter source Path")
 dest=raw_input("Enter Destination Path")
 def backup(source,destination):
@@ -18,13 +15,10 @@ def backup(source,destination):
 				print f+' exist'
 			else:
 				os.makedirs(destination+'/'+f)
-				 
 		for f in directories:
 			src = source+'/'+f
 			print src
 			dst = destination+'/'+f
 			print dst
 			backup(src,dst)
-		
-		
-backup(srce,dest)
+backup(srce,dest)'
